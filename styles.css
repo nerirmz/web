@@ -1,0 +1,60 @@
+/* Paleta otoñal: tonos cálidos y suaves */
+body {
+    font-family: 'Cormorant Garamond', serif;
+    background-color: #fdf6f0;
+    color: #4a2c2a;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #c97d60;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #f0a500;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #4a2c2a;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+button {
+    background-color: #c97d60;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #a35d47;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #d8a47f;
+    border-radius: 5px;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prímulas Crochet - Cotizador</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>Prímulas Crochet</h1>
+    <p>Cotiza tu pedido</p>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="cotizador.html">Cotizador</a>
+</nav>
+
+<div class="container">
+    <h2>Calculadora de Cotización</h2>
+    
+    <label for="producto">Tipo de producto:</label>
+    <select id="producto">
+        <option value="500">Bufanda - $500</option>
+        <option value="800">Manta - $800</option>
+        <option value="350">Gorro - $350</option>
+    </select>
+
+    <label for="cantidad">Cantidad:</label>
+    <input type="number" id="cantidad" value="1" min="1">
+
+    <button onclick="calcular()">Calcular Total</button>
+
+    <h3>Total: $<span id="total">0</span></h3>
+
+    <hr>
+
+    <h2>Deja tus datos</h2>
+    <form>
+        <label>Nombre:</label>
+        <input type="text" required>
+        
+        <label>Email:</label>
+        <input type="email" required>
+        
+        <label>Detalles adicionales:</label>
+        <textarea></textarea>
+        
+        <button type="submit">Enviar Cotización</button>
+    </form>
+</div>
+
+<script>
+function calcular() {
+    let precio = parseFloat(document.getElementById("producto").value);
+    let cantidad = parseInt(document.getElementById("cantidad").value);
+    let total = precio * cantidad;
+    document.getElementById("total").innerText = total.toFixed(2);
+}
+</script>
+
+</body>
+</html>
